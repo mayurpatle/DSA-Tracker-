@@ -1,6 +1,6 @@
 import pandas as pd, re, json
 
-SRC = 'D:\Desktop\DSA\dsa-tracker-src\scripts\DSA Tracker.xlsx'
+SRC = 'D:\Desktop\DSA\dsa-tracker-src\DSA Tracker.xlsx'
 xl = pd.ExcelFile(SRC)
 
 SKIP = {'Daily Solving  ', 'Sheet1', 'Two Pointers', 'Sorting   ', 'Math  Geometry  '}
